@@ -1,0 +1,1 @@
+modifique el archivo make, cambie el docker-compose por docker compose (sin el guion) ya que no me reconoce en esta version
